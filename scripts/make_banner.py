@@ -22,7 +22,8 @@ FONT_DIR = '/usr/share/fonts/truetype/dejavu'
 BOLD = os.path.join(FONT_DIR, 'DejaVuSans-Bold.ttf')
 REG = os.path.join(FONT_DIR, 'DejaVuSans.ttf')
 
-OUT = '/home/z/my-project/crawlclear/assets/banner.png'
+OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                   'assets', 'banner.png')
 
 
 def fit(text, path, size, max_w):

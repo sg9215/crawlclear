@@ -9,6 +9,7 @@ never the engine's control flow, output shape or exit semantics.
 import json
 import subprocess
 import sys
+from pathlib import Path
 
 import pytest
 
@@ -152,10 +153,11 @@ class TestHostileFetchInput:
 
 class TestHostileCliInput:
     def _cli(self, *args, stdin=None):
+        repo_root = Path(__file__).resolve().parent.parent
         return subprocess.run(
             [sys.executable, "-m", "crawlclear", *args],
             capture_output=True, text=True, timeout=60, input=stdin,
-            cwd="/home/z/my-project/crawlclear")
+            cwd=str(repo_root))
 
     def test_ua_injection_never_breaks_shape(self):
         p = self._cli("check", "--ua", "GPTBot; rm -rf /",

@@ -1,0 +1,12 @@
+# Classic e-commerce robots.txt: wildcards, anchors, crawl-delay
+User-agent: *
+Disallow: /*?sessionid=
+Disallow: /*.pdf$
+Disallow: /checkout/
+Allow: /checkout/coupon-view$
+Crawl-delay: 2
+Sitemap: https://shop.example.com/sitemap.xml
+
+User-agent: Bingbot
+Crawl-delay: 5
+Disallow: /admin/

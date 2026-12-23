@@ -1,0 +1,7 @@
+# Same token appears in two groups: RFC 9309 merges them at match time
+User-agent: ExampleBot
+Disallow: /foo
+Disallow: /bar
+
+User-agent: ExampleBot
+Disallow: /baz

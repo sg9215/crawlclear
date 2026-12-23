@@ -1,0 +1,3 @@
+# Everyone out: full blackout for unknown crawlers
+User-agent: *
+Disallow: /

@@ -1,0 +1,6 @@
+https://shop.example.com/products/42
+https://shop.example.com/products/42?sessionid=abc
+https://shop.example.com/checkout/pay
+https://shop.example.com/checkout/coupon-view
+https://shop.example.com/whitepaper.pdf
+https://shop.example.com/admin/dashboard

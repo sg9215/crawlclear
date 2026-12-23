@@ -1,0 +1,9 @@
+Disallow: /no-group-yet
+User-agent: BrokenBot
+Crawl-delay: very-soon
+Disallow: relative/path
+Allow:
+User-agent: BrokenBot
+Disallow: /real/rule
+Sitemap: not-a-url
+Unknown-Directive: whatever
